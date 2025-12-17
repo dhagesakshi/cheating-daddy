@@ -93,3 +93,11 @@ typings/
 out/
 .specstory
 .specstory/
+
+node_modules/
+dist/
+win-unpacked/
+*.exe
+*.dmg
+*.AppImage
+
