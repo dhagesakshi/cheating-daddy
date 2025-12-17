@@ -94,10 +94,21 @@ out/
 .specstory
 .specstory/
 
+# node
 node_modules/
+
+# electron build output
 dist/
 win-unpacked/
 *.exe
 *.dmg
 *.AppImage
+
+# react build
+renderer/dist/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+
 
